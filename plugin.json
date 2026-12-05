@@ -1,14 +1,14 @@
 {
   "name": "monipix-image-generator",
   "displayName": "Monipix AI Image Generator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Generate 1K, 2K, and native 4K images from text prompts or reference photos across 8 studio models with Monipix AI Image Generator.",
   "author": {
     "name": "Monipix",
     "url": "https://monipix.com"
   },
   "homepage": "https://monipix.com/tools/text-to-image",
-  "repository": "https://github.com/arkyu2077/monipix-image-generator-skill",
+  "repository": "https://github.com/monipix/ai-image-generator-skill",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Generate a native 4K 16:9 studio hero visual of a frosted skincare serum bottle on dark volcanic stone using Nano Banana 2.1",

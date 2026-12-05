@@ -8,12 +8,12 @@ Powered by **Monipix** Remote MCP (`https://image-generator.plugins.monipix.com/
 
 ### Gemini CLI
 ```bash
-gemini extensions install https://github.com/arkyu2077/monipix-image-generator-skill
+gemini extensions install https://github.com/monipix/ai-image-generator-skill
 ```
 
 ### Google Antigravity
 ```bash
-agy plugin install https://github.com/arkyu2077/monipix-image-generator-skill
+agy plugin install https://github.com/monipix/ai-image-generator-skill
 ```
 
 ### Direct Remote MCP (Any MCP Client)
