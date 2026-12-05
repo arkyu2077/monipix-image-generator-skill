@@ -1,6 +1,6 @@
 {
   "name": "monipix-image-generator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Generate 1K, 2K, and native 4K images from text prompts or reference photos across 8 studio models with Monipix AI Image Generator.",
   "contextFileName": "rules/GEMINI.md",
   "mcpServers": {
