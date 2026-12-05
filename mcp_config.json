@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "monipix-image-generator": {
+      "serverUrl": "https://image-generator.plugins.monipix.com/mcp"
+    }
+  }
+}
